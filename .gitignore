@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+*.log
+accounts.json
+token_cache.json
+devices.json
+guest_accounts.json
+guest_accounts.txt
+users.json
+coupons.json
+clan_state.json
+clan_history.json
+glory.json
+teams/*.json
